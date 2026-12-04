@@ -1,3 +1,7 @@
+# v0.5.1.4
+
+- Support `hasql-2.2`.
+
 # v0.5.1.3
 
 - Support `hasql-2.1`.
